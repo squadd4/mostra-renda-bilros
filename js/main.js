@@ -19,8 +19,8 @@
       navegacao: "Navegação", contactos: "Contactos", redes: "Redes sociais", email: "E-mail", telefone: "Telefone", morada: "Morada", site: "Site oficial",
       contactosPh: "Contactos oficiais a anunciar pela organização.", redesPh: "Redes sociais oficiais a anunciar.",
       notaRodape: "Protótipo académico · Comunicação Digital no Turismo. Dados da próxima edição assinalados como a anunciar; arquivo histórico documentado com fontes.",
-      creditosTitulo: "Créditos fotográficos (licenças abertas)",
-      creditosTexto: "Renata Apan (CC BY-SA 4.0), Hu Nhu (CC BY-SA 4.0), Acscosta (CC BY-SA 3.0), Anneli Salo (CC BY-SA 3.0), MoMu Antuérpia (CC BY-SA 4.0), IsabelMoMu (CC BY 4.0), Severn Siegfried Mitchell (CC BY-SA 4.0), Daderot / Leighton House (CC0), Cooper Hewitt (Domínio Público), Alexkom000 (CC BY 4.0), Serviço Hidrográfico da Marinha Portuguesa 1944 (Domínio Público) e Geolina163 (CC BY-SA 4.0), via Wikimedia Commons.",
+      creditosTitulo: "Créditos de imagem",
+      creditosTexto: "Cartazes oficiais 2011–2026 e logótipo: Câmara Municipal de Peniche. Fotografias do evento: arquivo da Mostra. Outras imagens com licença aberta: Renata Apan (CC BY-SA 4.0), Hu Nhu (CC BY-SA 4.0), Acscosta (CC BY-SA 3.0), Anneli Salo (CC BY-SA 3.0), MoMu Antuérpia (CC BY-SA 4.0), IsabelMoMu (CC BY 4.0), Severn Siegfried Mitchell (CC BY-SA 4.0), Daderot / Leighton House (CC0), Cooper Hewitt (Domínio Público), Alexkom000 (CC BY 4.0), Serviço Hidrográfico da Marinha Portuguesa 1944 (Domínio Público) e Geolina163 (CC BY-SA 4.0), via Wikimedia Commons.",
       provisorio: "Programa provisório", proposta: "Proposta editorial", porConfirmar: "A anunciar",
       verDetalhes: "Ver detalhes", de: "de", atividade: "atividade", atividades: "atividades", proposta1: "proposta", propostas: "propostas",
       todos: "Todos", todosDias: "Todos os dias", vazio: "Não há atividades com estes filtros.", mostrarTodas: "Mostrar todas",
@@ -48,15 +48,18 @@
       anatomiaTitulo: "Os quatro elementos na almofada",
       aAnunciar: "A anunciar", datasAnunciar: "Datas a anunciar", localAnunciar: "Espaço em Peniche a anunciar",
       entradaAnunciar: "A anunciar (entrada gratuita em 2026)",
-      verEdicao: "Ver ficha da edição", ampliarFoto: "Ampliar fotografia", fecharFoto: "Fechar ampliação", lerArtigo: "Ler proposta"
+      verEdicao: "Ver ficha da edição", ampliarFoto: "Ampliar fotografia", fecharFoto: "Fechar ampliação", lerArtigo: "Ler proposta",
+      cartaz: "Cartaz oficial", cartazAmpliar: "Ampliar cartaz", cartazesOficiais: "cartazes oficiais", verArquivo: "Ver no arquivo",
+      cartazSemFicha: "Cartaz oficial. Programa ainda não documentado em fonte oficial.", comCartaz: "Datas lidas no cartaz oficial",
+      anosNotaCartaz: "Para os anos com cartaz oficial, as datas foram lidas no próprio cartaz. Para os restantes não encontrámos fonte oficial e não sabemos se houve edição em todos."
     },
     en: {
       menu: "Menu", inicioAria: "home page", principal: "Main", rodapeNav: "Footer",
       navegacao: "Navigation", contactos: "Contact", redes: "Social media", email: "Email", telefone: "Phone", morada: "Address", site: "Official website",
       contactosPh: "Official contact details to be announced.", redesPh: "Official social channels to be announced.",
       notaRodape: "Academic prototype · Digital Tourism Communication. Upcoming edition details marked to be announced; past editions cite verified sources.",
-      creditosTitulo: "Photography credits (open licences)",
-      creditosTexto: "Renata Apan (CC BY-SA 4.0), Hu Nhu (CC BY-SA 4.0), Acscosta (CC BY-SA 3.0), Anneli Salo (CC BY-SA 3.0), MoMu Antwerp (CC BY-SA 4.0), IsabelMoMu (CC BY 4.0), Severn Siegfried Mitchell (CC BY-SA 4.0), Daderot / Leighton House (CC0), Cooper Hewitt (Public Domain), Alexkom000 (CC BY 4.0), Portuguese Navy Hydrographic Service 1944 (Public Domain) and Geolina163 (CC BY-SA 4.0), via Wikimedia Commons.",
+      creditosTitulo: "Image credits",
+      creditosTexto: "Official posters 2011–2026 and logo: Peniche Town Council. Event photographs: Show archive. Other images under open licences: Renata Apan (CC BY-SA 4.0), Hu Nhu (CC BY-SA 4.0), Acscosta (CC BY-SA 3.0), Anneli Salo (CC BY-SA 3.0), MoMu Antwerp (CC BY-SA 4.0), IsabelMoMu (CC BY 4.0), Severn Siegfried Mitchell (CC BY-SA 4.0), Daderot / Leighton House (CC0), Cooper Hewitt (Public Domain), Alexkom000 (CC BY 4.0), Portuguese Navy Hydrographic Service 1944 (Public Domain) and Geolina163 (CC BY-SA 4.0), via Wikimedia Commons.",
       provisorio: "Provisional programme", proposta: "Editorial proposal", porConfirmar: "To be announced",
       verDetalhes: "See details", de: "of", atividade: "activity", atividades: "activities", proposta1: "proposal", propostas: "proposals",
       todos: "All", todosDias: "All days", vazio: "No activities match these filters.", mostrarTodas: "Show all",
@@ -84,7 +87,10 @@
       anatomiaTitulo: "The four elements on the pillow",
       aAnunciar: "To be announced", datasAnunciar: "Dates to be announced", localAnunciar: "Peniche venue to be announced",
       entradaAnunciar: "To be announced (free admission in 2026)",
-      verEdicao: "View edition record", ampliarFoto: "Enlarge photograph", fecharFoto: "Close lightbox", lerArtigo: "Read proposal"
+      verEdicao: "View edition record", ampliarFoto: "Enlarge photograph", fecharFoto: "Close lightbox", lerArtigo: "Read proposal",
+      cartaz: "Official poster", cartazAmpliar: "Enlarge poster", cartazesOficiais: "official posters", verArquivo: "See in the archive",
+      cartazSemFicha: "Official poster. Programme not yet documented in an official source.", comCartaz: "Dates taken from the official poster",
+      anosNotaCartaz: "For years with an official poster, the dates come from the poster itself. For the others we found no official source and do not know whether there was an edition every year."
     }
   }[L];
 
@@ -94,7 +100,7 @@
     { id: "edicoes", href: "edicoes.html", nome: { pt: "Edições", en: "Editions" } },
     { id: "visitar", href: "visitar.html", nome: { pt: "Visitar", en: "Visit" } },
     { id: "como-chegar", href: "como-chegar.html", nome: { pt: "Como chegar", en: "Getting there" } },
-    { id: "duvidas", href: "duvidas.html", nome: { pt: "Dúvidas", en: "FAQ" } },
+    { id: "duvidas", href: "faq.html", nome: { pt: "FAQ", en: "FAQ" } },
     { id: "blog", href: "blog.html", nome: { pt: "Blog", en: "Blog" } },
     { id: "sobre", href: "sobre.html", nome: { pt: "Sobre", en: "About" } },
     { id: "contactos", href: "contactos.html", nome: { pt: "Contactos", en: "Contact" } }
@@ -189,7 +195,7 @@
     const links = PAGINAS.map((p) =>
       `<li><a href="${p.href}"${p.id === paginaAtual ? ' aria-current="page"' : ""}>${T(p.nome)}</a></li>`).join("");
     const outra = (L === "pt" ? "en/" : "../") + ficheiro;
-    const marca = `<svg class="assinatura__marca" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2L22 12L12 22L2 12Z"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg>`;
+    const marca = `<span class="assinatura__logo" aria-hidden="true"><img class="assinatura__logo-claro" src="${IMG_BASE}evento/logo-branco.png" alt="" width="800" height="641"><img class="assinatura__logo-escuro" src="${IMG_BASE}evento/logo-escuro.png" alt="" width="800" height="641"></span>`;
     const assin = L === "pt"
       ? `${marca}<span class="assinatura__texto"><span class="assinatura__linha1">Mostra Internacional de</span><span class="assinatura__linha2">Renda de Bilros</span></span>`
       : `${marca}<span class="assinatura__texto"><span class="assinatura__linha1">International</span><span class="assinatura__linha2">Bobbin Lace Show</span></span>`;
@@ -257,7 +263,10 @@
 
     alvo.innerHTML = `
       <div class="contentor">
-        <p class="rodape__wordmark">${esc(T(EVENTO.nome))}</p>
+        <div class="rodape__marca">
+          <img class="rodape__logo" src="${IMG_BASE}evento/logo-branco.png" alt="${esc(T(EVENTO.nome))}, Peniche" width="800" height="641" loading="lazy" decoding="async">
+          <p class="rodape__wordmark">${esc(T(EVENTO.nome))}</p>
+        </div>
         <div class="rodape__grelha">
           <div>
             <h2 class="rodape__titulo">${esc(EVENTO.cidade)}, Portugal</h2>
@@ -669,15 +678,19 @@
         <div class="numero"><span class="numero__valor">${EDICOES.length}</span><span class="numero__rotulo">${UI.edicoesDoc}</span></div>
         <div class="numero"><span class="numero__valor">${Math.min(...anosNums)}–${Math.max(...anosNums)}</span><span class="numero__rotulo">${UI.arcoTemporal}</span></div>
         <div class="numero"><span class="numero__valor">${Object.keys(FONTES).length}</span><span class="numero__rotulo">${UI.fontesOficiais}</span></div>
-        <div class="numero"><span class="numero__valor">${ANO_INICIO}</span><span class="numero__rotulo">${UI.desdeAno} ${ANO_INICIO}</span></div>`;
+        <div class="numero"><span class="numero__valor">${ANO_INICIO}</span><span class="numero__rotulo">${UI.desdeAno} ${ANO_INICIO}</span></div>
+        ${typeof CARTAZES !== "undefined" ? `<div class="numero"><span class="numero__valor">${CARTAZES.length}</span><span class="numero__rotulo">${UI.cartazesOficiais}</span></div>` : ""}`;
     }
 
-    const fotosArquivo = ["bilros-peniche.jpg", "renda-macro.jpg", "momu-renda.jpg", "bilros-leque.jpg", "almofada-museu.jpg", "momu-moda.jpg", "passerelle-moda.webp", "peniche-costa.jpg"];
+    const temCartaz = (ano) => typeof CARTAZES !== "undefined" && CARTAZES.some((c) => c.ano === ano);
 
-    alvo.innerHTML = EDICOES.map((e, idx) => {
+    alvo.innerHTML = EDICOES.map((e) => {
       const lista = (arr) => arr.map((x) => `<li>${formatarCampo(x)}</li>`).join("");
-      const f1 = fotosArquivo[idx % fotosArquivo.length];
-      const f2 = fotosArquivo[(idx + 1) % fotosArquivo.length];
+      const cartaz = temCartaz(e.ano) ? `
+          <button type="button" class="edicao__cartaz" data-cartaz-abrir="${e.ano}" aria-label="${UI.cartazAmpliar} ${e.ano}">
+            <img src="${IMG_BASE}evento/cartazes/${e.ano}.jpg" alt="${UI.cartaz} ${e.ano}" width="600" height="850" loading="lazy" decoding="async">
+            <span>${UI.cartaz} ${e.ano}</span>
+          </button>` : "";
       return `
       <article class="edicao" id="ano-${e.ano}" aria-labelledby="titulo-${e.ano}">
         <header class="edicao__cabecalho">
@@ -686,16 +699,13 @@
             <div><dt>${UI.quando}</dt><dd>${formatarCampo(e.datas)}</dd></div>
             <div><dt>${UI.onde}</dt><dd>${formatarCampo(e.local)}</dd></div>
           </dl>
+          ${cartaz}
         </header>
         <div class="edicao__corpo">
           ${e.numeros.length ? `<div class="edicao__numeros" aria-label="${UI.numeros}">${e.numeros.map((n) =>
             `<div class="numero numero--edicao"><span class="numero__valor">${esc(T(n.valor))}</span><span class="numero__rotulo">${esc(T(n.rotulo))}</span></div>`).join("")}</div>` : ""}
           ${e.moda.length ? `<section class="edicao__bloco edicao__bloco--moda"><h3>${UI.passerelle}</h3><ul>${lista(e.moda)}</ul></section>` : ""}
           ${e.destaques.length ? `<section class="edicao__bloco"><h3>${UI.destaques}</h3><ul>${lista(e.destaques)}</ul></section>` : ""}
-          <div class="edicao__fotos">
-            <img src="${IMG_BASE}${f1}" alt="${UI.edicao} ${e.ano}" width="900" height="600" loading="lazy" decoding="async">
-            <img src="${IMG_BASE}${f2}" alt="${UI.edicao} ${e.ano}" width="900" height="600" loading="lazy" decoding="async">
-          </div>
           <p class="edicao__fontes"><span>${UI.fontes}:</span> ${e.fontes.map((f) =>
             `<a href="${FONTES[f].url}" target="_blank" rel="noopener">${esc(FONTES[f].nome)}</a>`).join(" · ")}</p>
         </div>
@@ -708,10 +718,17 @@
       const ultimo = Math.max(...EDICOES.map((e) => +e.ano));
       const lista = [];
       for (let a = +ANO_INICIO; a < ultimo; a++) if (!conhecidos.has(String(a))) lista.push(a);
+      const cartazDe = (a) => (typeof CARTAZES !== "undefined" ? CARTAZES.find((c) => c.ano === String(a)) : null);
       falta.innerHTML = `
         <h2 class="titulo-secao">${UI.anosPorDocumentar}</h2>
-        <p class="entrada">${UI.desde} ${ANO_INICIO} (<a href="${FONTES.cm2025n.url}" target="_blank" rel="noopener">${esc(FONTES.cm2025n.nome)}</a>). ${UI.anosNota}</p>
-        <ul class="anos-falta">${lista.map((a) => `<li><span>${a}</span><small>${UI.semDados}</small></li>`).join("")}</ul>`;
+        <p class="entrada">${UI.desde} ${ANO_INICIO} (<a href="${FONTES.cm2025n.url}" target="_blank" rel="noopener">${esc(FONTES.cm2025n.nome)}</a>). ${UI.anosNotaCartaz}</p>
+        ${lista.some(cartazDe) ? `<ul class="anos-cartaz">${lista.filter(cartazDe).map((a) => {
+          const c = cartazDe(a);
+          return `<li id="ano-${a}"><button type="button" data-cartaz-abrir="${a}" aria-label="${UI.cartazAmpliar} ${a}">
+                 <img src="${IMG_BASE}evento/cartazes/${a}.jpg" alt="${UI.cartaz} ${a}" width="300" height="425" loading="lazy" decoding="async">
+                 <span>${a}</span><small>${esc(T(c.datas))} · ${UI.cartaz}</small></button></li>`;
+        }).join("")}</ul>` : ""}
+        <ul class="anos-falta">${lista.filter((a) => !cartazDe(a)).map((a) => `<li><span>${a}</span><small>${UI.semDados}</small></li>`).join("")}</ul>`;
     }
 
     if ("IntersectionObserver" in window) {
@@ -1161,6 +1178,165 @@
     }));
   }
 
+  /* ---------- Cartazes oficiais (pista horizontal + lightbox) ---------- */
+
+  function lightboxCartaz() {
+    let dlg = $("#lightbox-cartaz");
+    if (dlg) return dlg;
+    dlg = document.createElement("dialog");
+    dlg.id = "lightbox-cartaz";
+    dlg.className = "lightbox lightbox--cartaz";
+    dlg.setAttribute("aria-labelledby", "lightbox-cartaz-titulo");
+    dlg.innerHTML = `<div class="lightbox__interior">
+      <button type="button" class="lightbox__fechar" aria-label="${UI.fecharFoto}">×</button>
+      <div class="lightbox__media"></div>
+      <div class="lightbox__rodape">
+        <div><p class="lightbox__titulo" id="lightbox-cartaz-titulo"></p><p class="lightbox__meta"></p></div>
+        <div class="lightbox__nav">
+          <button type="button" class="cartazes__seta" data-lb-ant aria-label="←">←</button>
+          <button type="button" class="cartazes__seta" data-lb-seg aria-label="→">→</button>
+          <a class="ligacao-seta" href="#"></a>
+        </div>
+      </div>
+    </div>`;
+    document.body.appendChild(dlg);
+    const fechar = () => { if (dlg.open) dlg.close(); };
+    $(".lightbox__fechar", dlg).addEventListener("click", fechar);
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) fechar(); });
+    return dlg;
+  }
+
+  function abrirCartaz(ano) {
+    if (typeof CARTAZES === "undefined") return;
+    const dlg = lightboxCartaz();
+    const ordem = [...CARTAZES].reverse();
+    const idx = ordem.findIndex((c) => c.ano === ano);
+    if (idx < 0) return;
+    const mostrar = (i) => {
+      const c = ordem[(i + ordem.length) % ordem.length];
+      dlg.dataset.ano = c.ano;
+      const ed = EDICOES.find((e) => e.ano === c.ano);
+      $(".lightbox__media", dlg).innerHTML = `<img class="lightbox__img" src="${IMG_BASE}evento/cartazes/${c.ano}.jpg" alt="${UI.cartaz} ${c.ano}">`;
+      $(".lightbox__titulo", dlg).textContent = `${UI.cartaz} ${c.ano}`;
+      $(".lightbox__meta", dlg).textContent = `${T(c.datas)} ${c.ano} · Peniche${ed ? "" : " · " + UI.cartazSemFicha}`;
+      const a = $(".lightbox__rodape a", dlg);
+      a.href = `edicoes.html#ano-${c.ano}`;
+      a.textContent = ed ? `${UI.verEdicao} ${c.ano}` : UI.verArquivo;
+    };
+    $("[data-lb-ant]", dlg).onclick = () => mostrar(ordem.findIndex((c) => c.ano === dlg.dataset.ano) - 1);
+    $("[data-lb-seg]", dlg).onclick = () => mostrar(ordem.findIndex((c) => c.ano === dlg.dataset.ano) + 1);
+    dlg.onkeydown = (e) => {
+      if (e.key === "ArrowLeft") $("[data-lb-ant]", dlg).click();
+      if (e.key === "ArrowRight") $("[data-lb-seg]", dlg).click();
+    };
+    mostrar(idx);
+    if (typeof dlg.showModal === "function" && !dlg.open) dlg.showModal();
+  }
+
+  function cartazes() {
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-cartaz-abrir]");
+      if (b) abrirCartaz(b.dataset.cartazAbrir);
+    });
+
+    const pista = $("[data-cartazes]");
+    if (!pista || typeof CARTAZES === "undefined") return;
+    const lista = [...CARTAZES].reverse();
+    pista.innerHTML = `<ol class="cartazes__lista">${lista.map((c, i) => `
+      <li class="cartaz" style="--i:${i}">
+        <button type="button" class="cartaz__btn" data-cartaz-abrir="${c.ano}" aria-label="${UI.cartazAmpliar} ${c.ano}, ${esc(T(c.datas))}">
+          <span class="cartaz__papel"><img src="${IMG_BASE}evento/cartazes/${c.ano}.jpg" alt="" width="600" height="850" loading="${i < 4 ? "eager" : "lazy"}" decoding="async" draggable="false"></span>
+          <span class="cartaz__legenda"><span class="cartaz__ano">${c.ano}</span><span class="cartaz__datas">${esc(T(c.datas))}</span></span>
+        </button>
+      </li>`).join("")}</ol>`;
+
+    const barra = $("[data-cartazes-progresso]");
+    const passo = () => { const c = $(".cartaz", pista); return c ? c.getBoundingClientRect().width + 24 : 300; };
+    const progresso = () => {
+      const max = pista.scrollWidth - pista.clientWidth;
+      if (barra) barra.style.transform = `scaleX(${max > 0 ? Math.max(0.06, pista.scrollLeft / max) : 1})`;
+    };
+    pista.addEventListener("scroll", progresso, { passive: true });
+    progresso();
+    const ant = $("[data-cartazes-ant]"), seg = $("[data-cartazes-seg]");
+    if (ant) ant.addEventListener("click", () => pista.scrollBy({ left: -passo() * 2, behavior: reduzir ? "auto" : "smooth" }));
+    if (seg) seg.addEventListener("click", () => pista.scrollBy({ left: passo() * 2, behavior: reduzir ? "auto" : "smooth" }));
+    pista.addEventListener("keydown", (e) => {
+      if (e.target !== pista) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); pista.scrollBy({ left: passo(), behavior: "smooth" }); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); pista.scrollBy({ left: -passo(), behavior: "smooth" }); }
+    });
+
+    // Arrastar com o rato (o toque usa o scroll nativo)
+    let x0 = 0, s0 = 0, arrastou = false, ativo = false;
+    pista.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      ativo = true; arrastou = false; x0 = e.clientX; s0 = pista.scrollLeft;
+    });
+    addEventListener("pointermove", (e) => {
+      if (!ativo) return;
+      const dx = e.clientX - x0;
+      if (Math.abs(dx) > 5) { arrastou = true; pista.classList.add("a-arrastar"); }
+      if (arrastou) pista.scrollLeft = s0 - dx;
+    });
+    addEventListener("pointerup", () => { ativo = false; pista.classList.remove("a-arrastar"); });
+    pista.addEventListener("click", (e) => { if (arrastou) { e.stopPropagation(); e.preventDefault(); arrastou = false; } }, true);
+
+    // Inclinação subtil do cartaz em direção ao cursor
+    if (!reduzir && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      $$(".cartaz__btn", pista).forEach((b) => {
+        const papel = $(".cartaz__papel", b);
+        b.addEventListener("pointermove", (e) => {
+          if (ativo) return;
+          const r = b.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
+          papel.style.transform = `translateY(-10px) rotateX(${(-py * 7).toFixed(2)}deg) rotateY(${(px * 9).toFixed(2)}deg)`;
+          papel.style.setProperty("--brilho-x", `${((px + 0.5) * 100).toFixed(1)}%`);
+          papel.style.setProperty("--brilho-y", `${((py + 0.5) * 100).toFixed(1)}%`);
+        });
+        b.addEventListener("pointerleave", () => { papel.style.transform = ""; });
+      });
+    }
+  }
+
+  /* ---------- Herói: parallax subtil do retrato ---------- */
+
+  function heroiMovimento() {
+    const ret = $("[data-parallax]");
+    const heroi = $(".heroi");
+    if (!ret || !heroi || reduzir) return;
+    let pedido = 0;
+    const atualizar = () => {
+      pedido = 0;
+      const y = Math.min(scrollY, innerHeight);
+      ret.style.setProperty("--py", `${(y * -0.12).toFixed(1)}px`);
+      heroi.style.setProperty("--bgy", `${(y * 0.18).toFixed(1)}px`);
+    };
+    addEventListener("scroll", () => { if (!pedido) pedido = requestAnimationFrame(atualizar); }, { passive: true });
+    atualizar();
+  }
+
+  /* ---------- FAQ: dados estruturados (FAQPage) ---------- */
+
+  function faqSchema() {
+    if (paginaAtual !== "duvidas" || typeof DUVIDAS === "undefined") return;
+    const limpar = (v) => String(T(v) ?? "").replace(/\[[^\]]+\]/g, UI.aAnunciar);
+    const dados = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      inLanguage: L === "pt" ? "pt-PT" : "en",
+      mainEntity: DUVIDAS.map((q) => ({
+        "@type": "Question",
+        name: limpar(q.pergunta),
+        acceptedAnswer: { "@type": "Answer", text: limpar(q.resposta) }
+      }))
+    };
+    const s = document.createElement("script");
+    s.type = "application/ld+json";
+    s.textContent = JSON.stringify(dados);
+    document.head.appendChild(s);
+  }
+
   /* ---------- Revelar com scroll ---------- */
 
   function revelar() {
@@ -1193,5 +1369,6 @@
   cabecalho(); rodape(); campos(); condicionais();
   contagem(); destaques(); passerelle(); provaInterativa();
   edicoes(); duvidas(); blogLista(); artigo(); programa();
-  rendaAnimada(); anatomiaRenda(); contactos(); formularios(); revelar();
+  rendaAnimada(); anatomiaRenda(); contactos(); formularios();
+  cartazes(); heroiMovimento(); faqSchema(); revelar();
 })();

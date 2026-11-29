@@ -15,7 +15,7 @@ en/                 Versão inglesa (gerada a partir dos mesmos modelos)
 programa.html       Programa por dias, filtros e detalhes de cada atividade
 visitar.html        Visitar e participar
 como-chegar.html    Como chegar
-duvidas.html        Dúvidas frequentes
+faq.html            FAQ (perguntas frequentes); duvidas.html redireciona para aqui
 blog.html           Lista de artigos (antes, durante, depois)
 artigo.html         Artigo individual (artigo.html#nome-do-artigo)
 sobre.html          Sobre
@@ -23,7 +23,7 @@ contactos.html      Contactos e newsletter demonstrativa
 css/estilo.css      Aspeto visual (cores e letras no início do ficheiro)
 js/conteudo.js      TODOS os textos editáveis: datas, local, programa, dúvidas, blog
 js/main.js          Comportamento (menu, filtros, perguntas expansíveis)
-img/                Pasta para as fotografias
+img/                Fotografias; img/evento/ tem o logótipo oficial, as fotografias do evento e os cartazes 2011–2026
 ESTRATEGIA.md       Estratégia, mapa do site, ação de cada página e dados por confirmar
 .docs/              Documentação completa do projeto (contexto, histórico, pendentes)
 ```
@@ -38,8 +38,9 @@ Quase tudo se muda em `js/conteudo.js`:
 
 - **Data, local, entrada:** objeto `EVENTO` no início.
 - **Programa:** lista `ATIVIDADES`. Para destacar uma atividade na página inicial, use `destaque: true`.
-- **Dúvidas:** lista `DUVIDAS`. `inicio: true` mostra a pergunta na página inicial.
+- **FAQ:** lista `DUVIDAS`. `inicio: true` mostra a pergunta na página inicial.
 - **Blog:** lista `ARTIGOS`.
+- **Cartazes oficiais:** lista `CARTAZES` (ano e datas lidas no cartaz). Ficheiros em `img/evento/cartazes/<ano>.jpg`.
 
 Um texto entre `[PARÊNTESES RETOS]` aparece a amarelo como "por confirmar". Quando escrever o dado real, o amarelo desaparece.
 

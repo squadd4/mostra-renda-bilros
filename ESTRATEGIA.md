@@ -15,7 +15,7 @@ Documento de apoio ao trabalho académico (Comunicação Digital no Turismo, Aul
 
 | Persona | Quem é | O que procura | Onde está a resposta |
 |---|---|---|---|
-| Principal | Visitante interessado em cultura e tradições, consulta no telemóvel | Quando e onde, o que ver, como chegar | Início, Programa, Como chegar, Dúvidas |
+| Principal | Visitante interessado em cultura e tradições, consulta no telemóvel | Quando e onde, o que ver, como chegar | Início, Programa, Como chegar, FAQ |
 | Secundária | Rendilheira, artesão ou entusiasta | Demonstrações, encontros, oficinas, como participar | Programa (filtros), Visitar e participar (bloco para artesãos), Blog |
 
 ### Necessidades prioritárias e resposta do site
@@ -41,7 +41,7 @@ Início                (PT na raiz · EN em en/, com seletor PT / EN em todas as
 ├── Edições ──────────── arquivo das edições anteriores (2011–2026), com fontes
 ├── Visitar e participar
 ├── Como chegar
-├── Dúvidas frequentes
+├── FAQ (perguntas frequentes)
 ├── Blog ─────────────── artigo (3 propostas editoriais)
 ├── Sobre
 └── Contactos (inclui newsletter demonstrativa)
@@ -56,7 +56,7 @@ Início                (PT na raiz · EN em en/, com seletor PT / EN em todas as
 | Edições | Ambas | Explorar uma edição anterior e voltar ao programa | Prova do valor e da dimensão internacional, com dados verificados | **Explorar o programa** (chamada final) |
 | Visitar e participar | Visitante; bloco para artesãos | Ver as oficinas e as condições de participação | Condições de entrada e participação reunidas, sem surpresas | **Ver oficinas no programa** |
 | Como chegar | Visitante | Abrir o local no mapa | Morada, transportes, estacionamento e acessibilidade | **Abrir no Google Maps** (só com local confirmado) |
-| Dúvidas frequentes | Visitante, famílias | Encontrar uma resposta e, se faltar, contactar | Respostas curtas às perguntas mais comuns | **Contactar a organização** |
+| FAQ | Visitante, famílias | Encontrar uma resposta e, se faltar, contactar | Respostas curtas às perguntas mais comuns | **Contactar a organização** |
 | Blog | Ambas | Ler um artigo | Conhecer a técnica, as pessoas e os bastidores | **Ler artigo** (título do cartão) |
 | Sobre | Ambas, sobretudo a secundária | Ver as demonstrações | Perceber o valor cultural da renda de bilros | **Ver demonstrações no programa** |
 | Contactos | Ambas | Contactar ou subscrever a newsletter | Canal oficial para dúvidas e novidades | **Subscrever a newsletter** (demonstrativo) |
@@ -68,7 +68,7 @@ Início                (PT na raiz · EN em en/, com seletor PT / EN em todas as
 3. **Botão principal:** "Explorar o programa", maior e preenchido. "Como chegar" é uma ligação secundária. ✔
 4. **Destaques:** três atividades marcadas como "Exemplo provisório". ✔
 5. **Prova social:** galeria, testemunho e números, todos como espaços a preencher com dados verificados. ✔
-6. **Dúvidas:** quatro perguntas expansíveis e ligação "Ver todas as perguntas". ✔
+6. **FAQ:** quatro perguntas à vista e ligação "Ver a FAQ completa". ✔
 
 Extra: seleção de três artigos do blog e rodapé com navegação e contactos.
 
@@ -79,6 +79,13 @@ Extra: seleção de três artigos do blog e rodapé com navegação e contactos.
 - Na página inicial: secção noturna "Da almofada à passerelle", com carrossel de coordenados (espaços para fotografias autorizadas).
 - Movimento: renda de bilros desenhada em direto no herói (fios, alfinetes e bilros a balançar), faixa de anos em movimento, fio de leitura no topo, carrossel e entrada suave das secções. Tudo para quem pede movimento reduzido.
 - Contagem decrescente pronta: ativa-se ao preencher `dataInicio` em `js/conteudo.js`.
+
+## 4c. Versão 3: imagens reais do evento
+
+- Herói com fotografia da Mostra (renda em construção na almofada) e retrato com véu de renda; selo circular e logótipo oficial no cabeçalho e no rodapé.
+- Nova secção "A Mostra em cartaz": os 14 cartazes oficiais (2011–2026) numa pista horizontal com ampliação. Reforça a prova social (bloco 5).
+- Página Edições: cada edição mostra o seu cartaz; os anos 2012, 2014 e 2016–2019 passam a ter datas lidas no cartaz oficial.
+- "Dúvidas" passa a "FAQ" no menu, na página inicial e na página própria (faq.html), com dados estruturados FAQPage para o Google.
 
 ## 5. Plano do blog
 

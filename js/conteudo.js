@@ -329,6 +329,29 @@ const EDICOES = [
 
 /* Anos sem dados verificados. Segundo a Câmara Municipal de Peniche (2025),
    a Mostra realiza-se "desde 2006". Não sabemos se houve edição em todos os anos. */
+/* ---------------------------------------------------------------------
+   CARTAZES OFICIAIS  ·  OFFICIAL POSTERS
+   Ficheiros em img/evento/cartazes/<ano>.jpg. As datas foram lidas
+   no próprio cartaz (fonte primária). Não há cartaz para 2020 e 2021.
+   --------------------------------------------------------------------- */
+
+const CARTAZES = [
+  { ano: "2011", datas: { pt: "21 a 24 de julho", en: "21–24 July" } },
+  { ano: "2012", datas: { pt: "26 a 29 de julho", en: "26–29 July" } },
+  { ano: "2013", datas: { pt: "25 a 28 de julho", en: "25–28 July" } },
+  { ano: "2014", datas: { pt: "24 a 27 de julho", en: "24–27 July" } },
+  { ano: "2015", datas: { pt: "23 a 26 de julho", en: "23–26 July" } },
+  { ano: "2016", datas: { pt: "21 a 24 de julho", en: "21–24 July" } },
+  { ano: "2017", datas: { pt: "20 a 23 de julho", en: "20–23 July" } },
+  { ano: "2018", datas: { pt: "19 a 22 de julho", en: "19–22 July" } },
+  { ano: "2019", datas: { pt: "18 a 21 de julho", en: "18–21 July" } },
+  { ano: "2022", datas: { pt: "15 a 17 de julho", en: "15–17 July" } },
+  { ano: "2023", datas: { pt: "14 a 16 de julho", en: "14–16 July" } },
+  { ano: "2024", datas: { pt: "12 a 14 de julho", en: "12–14 July" } },
+  { ano: "2025", datas: { pt: "11 a 13 de julho", en: "11–13 July" } },
+  { ano: "2026", datas: { pt: "10 a 12 de julho", en: "10–12 July" } }
+];
+
 const ANO_INICIO = "2006";
 
 /* ---------------------------------------------------------------------

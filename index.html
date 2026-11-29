@@ -40,7 +40,9 @@
 <main id="conteudo" tabindex="-1">
 <!-- 1 · MENSAGEM PRINCIPAL · 2 · DATA E LOCAL · 3 · BOTÃO PRINCIPAL -->
 <section class="heroi" aria-labelledby="titulo-heroi">
-  <img class="heroi__bg" src="img/hero-maos-renda.jpg" alt="Mãos de rendilheira a cruzar bilros e alfinetes sobre uma almofada tradicional de renda" width="1920" height="2031" fetchpriority="high" decoding="async">
+  <div class="heroi__media">
+    <img class="heroi__bg" src="img/evento/renda-almofada.jpg" alt="Renda de bilros em construção sobre a almofada, com bilros de madeira, alfinetes coloridos e o pique" width="1600" height="1062" fetchpriority="high" decoding="async">
+  </div>
   <div class="contentor heroi__conteudo">
     <div class="heroi__principal">
       <h1 class="heroi__titulo" id="titulo-heroi">
@@ -54,16 +56,27 @@
           <a class="botao botao--principal" href="programa.html">Explorar o programa</a>
           <a class="ligacao-seta" href="como-chegar.html">Como chegar</a>
         </div>
-        <a class="heroi__scroll" href="#titulo-destaques">Explorar ↓</a>
       </div>
     </div>
+    <figure class="heroi__retrato" data-load style="--d:520ms" data-parallax>
+      <div class="heroi__retrato-img"><img src="img/evento/veu-renda.jpg" alt="Modelo com traje tradicional negro e véu de renda de bilros" width="666" height="1000" decoding="async"></div>
+      <figcaption>A renda vestida</figcaption>
+      <svg class="heroi__selo" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <defs><path id="selo-circulo" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <g class="heroi__selo-roda"><text><textPath href="#selo-circulo" textLength="289">MOSTRA INTERNACIONAL · RENDA DE BILROS · PENICHE · </textPath></text></g>
+        <path d="M60 30 l3 3 v10 l-1.5 3 v22 c4 2 6 6 6 11 a7.5 7.5 0 0 1 -15 0 c0 -5 2 -9 6 -11 v-22 l-1.5 -3 v-10 z" fill="currentColor"/>
+      </svg>
+    </figure>
     <dl class="essencial" data-load style="--d:420ms" aria-label="Informações essenciais">
       <div><dt>Quando</dt><dd data-campo="datas"></dd></div>
       <div><dt>Onde</dt><dd><span data-campo="local"></span>, <span data-campo="cidade"></span></dd></div>
       <div><dt>Entrada</dt><dd data-campo="entrada"></dd></div>
     </dl>
   </div>
+  <a class="heroi__scroll" href="#titulo-destaques"><span>Descer</span><i aria-hidden="true"></i></a>
 </section>
+
+<div class="faixa" aria-hidden="true"><div class="faixa__trilho"><span>Renda ao vivo</span><i aria-hidden="true">✦</i><span>Rendas na Moda</span><i aria-hidden="true">✦</i><span>enLACEs</span><i aria-hidden="true">✦</i><span>Dia da Rendilheira</span><i aria-hidden="true">✦</i><span>Comitivas internacionais</span><i aria-hidden="true">✦</i><span>Oficinas</span><i aria-hidden="true">✦</i><span>Museu da Renda de Bilros</span><i aria-hidden="true">✦</i><span>Peniche desde 2006</span><i aria-hidden="true">✦</i><span>Renda ao vivo</span><i aria-hidden="true">✦</i><span>Rendas na Moda</span><i aria-hidden="true">✦</i><span>enLACEs</span><i aria-hidden="true">✦</i><span>Dia da Rendilheira</span><i aria-hidden="true">✦</i><span>Comitivas internacionais</span><i aria-hidden="true">✦</i><span>Oficinas</span><i aria-hidden="true">✦</i><span>Museu da Renda de Bilros</span><i aria-hidden="true">✦</i><span>Peniche desde 2006</span><i aria-hidden="true">✦</i></div></div>
 
 <!-- 4 · DESTAQUES (Sticky Photo + Active List) -->
 <section class="destaques-palco" aria-labelledby="titulo-destaques">
@@ -107,39 +120,33 @@
   </div>
 </section>
 
-<section class="prova-galeria" aria-label="Imagens do universo da Mostra">
+<section class="cartazes" aria-labelledby="titulo-cartazes">
   <div class="contentor">
-    <div class="triptico">
-      <figure data-revelar style="--i:0">
-        <div class="triptico__frame">
-          <img src="img/peniche-costa.jpg" alt="Casario tradicional junto à costa atlântica de Peniche" width="1920" height="1280" loading="lazy" decoding="async">
-        </div>
-        <figcaption>Peniche acolhe a Mostra Internacional desde 2006.</figcaption>
-      </figure>
-      <figure data-revelar style="--i:1">
-        <div class="triptico__frame">
-          <img src="img/bilros-peniche.jpg" alt="Peças de renda de bilros de Peniche expostas sobre fundo escuro" width="1038" height="744" loading="lazy" decoding="async">
-        </div>
-        <figcaption>Motivos marinhos e geométricos em renda de Peniche.</figcaption>
-      </figure>
-      <figure data-revelar style="--i:2">
-        <div class="triptico__frame">
-          <img src="img/renda-macro.jpg" alt="Pormenor de renda em construção presa por alfinetes azuis" width="1920" height="1447" loading="lazy" decoding="async">
-        </div>
-        <figcaption>Entrelaçar de fios e alfinetes ao vivo.</figcaption>
-      </figure>
-    </div>
-    <div class="prova-galeria__rodape">
-      <p class="nota-pendente">Testemunhos de visitantes e fotografias oficiais da próxima edição serão publicados após autorização.</p>
-      <a class="ligacao-seta" href="edicoes.html">Consultar todas as edições e fontes</a>
+    <div class="cartazes__topo" data-revelar>
+      <div>
+        <p class="sobretitulo">2011 — 2026</p>
+        <h2 class="titulo-secao" id="titulo-cartazes">A Mostra <em>em cartaz</em></h2>
+      </div>
+      <p class="cartazes__entrada">Catorze cartazes oficiais, de 2011 a 2026. Verão a verão, a renda de bilros passa da almofada para a fotografia, a moda e o mundo.</p>
     </div>
   </div>
+  <div class="cartazes__pista" data-cartazes tabindex="0" role="region" aria-label="Cartazes oficiais da Mostra, de 2011 a 2026"></div>
+  <div class="contentor cartazes__rodape">
+    <div class="cartazes__controlos">
+      <button type="button" class="cartazes__seta" data-cartazes-ant aria-label="Cartaz anterior">←</button>
+      <button type="button" class="cartazes__seta" data-cartazes-seg aria-label="Cartaz seguinte">→</button>
+      <span class="cartazes__progresso" aria-hidden="true"><span data-cartazes-progresso></span></span>
+      <span class="cartazes__dica">Arraste ou use as setas</span>
+    </div>
+    <a class="ligacao-seta" href="edicoes.html">Explorar o arquivo das edições</a>
+  </div>
+  <div class="contentor"><p class="nota-pendente cartazes__nota">Testemunhos de visitantes e fotografias oficiais da próxima edição serão publicados após autorização.</p></div>
 </section>
 
-<!-- 6 · DÚVIDAS FREQUENTES (Tabela aberta) -->
+<!-- 6 · FAQ (perguntas frequentes à vista) -->
 <section class="duvidas-secao" aria-labelledby="titulo-duvidas">
   <div class="contentor">
-    <h2 class="titulo-secao" id="titulo-duvidas">Dúvidas <em>frequentes</em></h2>
+    <h2 class="titulo-secao titulo-faq" id="titulo-duvidas">FAQ <em>perguntas frequentes</em></h2>
     <div class="duvidas-tabela" data-duvidas="inicio"></div>
     <div class="duvidas-secao__rodape" data-revelar>
       <div class="duvidas-secao__dicas">
@@ -149,7 +156,7 @@
       </div>
       <div class="acoes">
         <a class="botao botao--secundario" href="visitar.html">Visitar e participar</a>
-        <a class="ligacao-seta" href="duvidas.html">Ver todas as perguntas</a>
+        <a class="ligacao-seta" href="faq.html">Ver a FAQ completa</a>
       </div>
     </div>
   </div>
