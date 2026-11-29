@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Como chegar · Mostra Internacional de Renda de Bilros</title>
+<meta name="description" content="Local, transportes, estacionamento e acessibilidade.">
+<meta property="og:title" content="Como chegar · Mostra Internacional de Renda de Bilros">
+<meta property="og:description" content="Local, transportes, estacionamento e acessibilidade.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312294c'/%3E%3Cpath d='M16 5L27 16L16 27L5 16Z' fill='none' stroke='%23ffffff' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="pt-PT" href="como-chegar.html">
+<link rel="alternate" hreflang="en" href="en/como-chegar.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="como-chegar" data-ficheiro="como-chegar.html">
+<a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+<header class="cabecalho" id="cabecalho"></header>
+<noscript><p class="contentor">Este protótipo precisa de JavaScript para mostrar o menu e os conteúdos.</p></noscript>
+
+<main id="conteudo" tabindex="-1">
+<section class="pagina-topo">
+  <div class="contentor">
+    <div class="pagina-topo__grelha">
+      <div class="pagina-topo__texto">
+        <h1 class="titulo-pagina">Onde fica a <em>Mostra</em></h1>
+        <p class="entrada">Local em Peniche, transportes, estacionamento e condições de acessibilidade.</p>
+      </div>
+      <aside class="pagina-topo__meta" aria-label="Dados do recinto">
+        <strong>Peniche, Portugal</strong>
+        <span data-campo="datas"></span>
+        <a class="ligacao-seta" href="#acessibilidade">Condições de acessibilidade</a>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="secao" aria-labelledby="titulo-local">
+  <div class="contentor duas-colunas">
+    <div style="display:grid;gap:1.5rem;align-content:start">
+      <h2 class="titulo-secao" id="titulo-local"><span data-campo="local"></span></h2>
+      <dl class="ficha">
+        <div><dt>Morada</dt><dd data-campo="morada"></dd></div>
+        <div><dt>Localidade</dt><dd data-campo="cidade"></dd></div>
+        <div><dt>Datas</dt><dd data-campo="datas"></dd></div>
+      </dl>
+      <div class="acoes">
+        <a class="botao botao--principal" data-se="googleMapsUrl" href="#" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        <p class="nota-pendente" data-se-nao="googleMapsUrl">A ligação direta para o Google Maps ativa-se assim que o espaço oficial da próxima edição for confirmado. Em 2026 realizou-se no Pavilhão Multiusos de Peniche.</p>
+      </div>
+    </div>
+    <figure class="mapa-foto">
+      <img src="img/peniche-mapa-1944.jpg" alt="Plano hidrográfico histórico da Península de Peniche (1944)" width="1920" height="1782" loading="lazy" decoding="async">
+      <figcaption>Plano histórico da Península de Peniche (Serviço Hidrográfico da Marinha, 1944) — o mapa interativo oficial entra após confirmação do espaço.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="secao secao--branca" aria-label="Formas de chegar">
+  <div class="contentor blocos">
+    <article class="bloco">
+      <div class="bloco__cabecalho">
+        <svg class="bloco__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 17h14M6 12l2-5h8l2 5M4 12h16v5H4z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg>
+        <h2>De carro</h2>
+      </div>
+      <p class="nota-pendente">Acessos principais via IP6 / A8 (saída Peniche). Tempos de referência e indicações finais a confirmar com o recinto.</p>
+    </article>
+    <article class="bloco">
+      <div class="bloco__cabecalho">
+        <svg class="bloco__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="4" width="14" height="14"/><path d="M5 12h14M8 20v-2M16 20v-2"/></svg>
+        <h2>Transportes públicos</h2>
+      </div>
+      <p class="nota-pendente">Horários de autocarros regionais e paragem mais próxima a indicar após confirmação do espaço.</p>
+    </article>
+    <article class="bloco">
+      <div class="bloco__cabecalho">
+        <svg class="bloco__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M10 16V8h3.5a2.5 2.5 0 0 1 0 5H10"/></svg>
+        <h2>Estacionamento</h2>
+      </div>
+      <p class="nota-pendente">Parques próximos e distâncias a pé a confirmar.</p>
+    </article>
+    <article class="bloco bloco--destaque" id="acessibilidade">
+      <div class="bloco__cabecalho">
+        <svg class="bloco__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M10 9h4l1 5h4v2h-5l-1-4h-2l-2 7H7l2-7"/></svg>
+        <h2>Acessibilidade</h2>
+      </div>
+      <ul>
+        <li>Acesso sem degraus: a anunciar</li>
+        <li>Casa de banho adaptada: a anunciar</li>
+        <li>Estacionamento reservado: a anunciar</li>
+        <li>Lugares sentados nos desfiles: a anunciar</li>
+      </ul>
+      <div class="acoes"><a class="ligacao-seta" href="duvidas.html">Mais dúvidas sobre acessibilidade</a></div>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+<script src="js/conteudo.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

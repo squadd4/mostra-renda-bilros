@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Programa · Mostra Internacional de Renda de Bilros</title>
+<meta name="description" content="Programa por dias, horários e tipo de atividade: demonstrações, exposições, desfiles e oficinas.">
+<meta property="og:title" content="Programa · Mostra Internacional de Renda de Bilros">
+<meta property="og:description" content="Programa por dias, horários e tipo de atividade: demonstrações, exposições, desfiles e oficinas.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312294c'/%3E%3Cpath d='M16 5L27 16L16 27L5 16Z' fill='none' stroke='%23ffffff' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="pt-PT" href="programa.html">
+<link rel="alternate" hreflang="en" href="en/programa.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="programa" data-ficheiro="programa.html">
+<a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+<header class="cabecalho" id="cabecalho"></header>
+<noscript><p class="contentor">Este protótipo precisa de JavaScript para mostrar o menu e os conteúdos.</p></noscript>
+
+<main id="conteudo" tabindex="-1">
+<section class="pagina-topo">
+  <div class="contentor">
+    <div class="pagina-topo__grelha">
+      <div class="pagina-topo__texto">
+        <h1 class="titulo-pagina">Programa <em>dia a dia</em></h1>
+        <p class="entrada">Demonstrações, exposições, desfiles, oficinas e encontros. Filtre por dia ou tipo, pesquise e guarde atividades no seu roteiro.</p>
+      </div>
+      <figure class="pagina-topo__foto">
+        <img src="img/bilros-leque.jpg" alt="Almofada azul com leque de bilros de madeira e desenho picado" width="1600" height="1000" fetchpriority="high" decoding="async">
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="contentor secao-curta" aria-label="Programa">
+  <div class="programa__barra">
+    <div class="filtros-conjunto">
+      <div class="filtros__grupo">
+        <p class="filtros__rotulo" id="rotulo-dia">Dia</p>
+        <div class="filtros" data-filtros-dia role="group" aria-labelledby="rotulo-dia"></div>
+      </div>
+      <div class="filtros__grupo">
+        <p class="filtros__rotulo" id="rotulo-tipo">Tipo de atividade</p>
+        <div class="filtros" data-filtros-tipo role="group" aria-labelledby="rotulo-tipo"></div>
+      </div>
+    </div>
+    <p class="programa__contagem" data-programa-contagem aria-live="polite"></p>
+  </div>
+  <div class="programa__ferramentas" data-programa-ferramentas></div>
+  <p class="nota-pendente" style="margin-bottom:1rem"><span class="selo selo--provisorio">Programa provisório</span> Estrutura exemplificativa até publicação do programa oficial.</p>
+  <div data-programa></div>
+</section>
+
+<section class="chamada">
+  <div class="contentor">
+    <h2>Já escolheu o que quer ver? Saiba como chegar.</h2>
+    <a class="botao" href="como-chegar.html">Ver como chegar</a>
+  </div>
+</section>
+
+<dialog class="dialogo" id="detalhe-atividade" aria-labelledby="detalhe-titulo">
+  <div class="dialogo__interior">
+    <button type="button" class="dialogo__fechar">×</button>
+    <div class="dialogo__conteudo"></div>
+  </div>
+</dialog>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+<script src="js/conteudo.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
